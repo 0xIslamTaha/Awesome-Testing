@@ -7,6 +7,7 @@
 - http://gettaurus.org/
 
 ## UI Testing:
+- [Agent QA](https://github.com/vostride/agent-qa) - Agentic QA CLI and MCP server for natural-language web and mobile tests.
 - [All you need to know about the Selenium Framework](https://www.browserstack.com/guide/selenium-framework)
 - [selenium-python](https://selenium-python.readthedocs.io)
 - [My Selenium Tests Aren't Stable!](https://testing.googleblog.com/2009/06/my-selenium-tests-arent-stable.html)
